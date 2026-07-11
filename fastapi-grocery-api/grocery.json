@@ -1,0 +1,23 @@
+{
+    "P01": {
+        "id": "P01",
+        "name": "Laptop",
+        "description": "good thing",
+        "price": 90000.0,
+        "availability": true
+    },
+    "P02": {
+        "id": "P02",
+        "name": "Macbook",
+        "description": "Excellent thing",
+        "price": 20000.0,
+        "availability": true
+    },
+    "P04": {
+        "id": "P04",
+        "name": "samrt phone",
+        "description": "avg product",
+        "price": 25000.0,
+        "availability": true
+    }
+}

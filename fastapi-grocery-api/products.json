@@ -1,0 +1,23 @@
+[
+  {
+    "id": "p1",
+    "name": "Smartphone",
+    "price": 29999,
+    "stock": 50,
+    "category": "Electronics"
+  },
+  {
+    "id": "p2",
+    "name": "Laptop",
+    "price": 75999,
+    "stock": 20,
+    "category": "Electronics"
+  },
+  {
+    "id": "p3",
+    "name": "Running Shoes",
+    "price": 4999,
+    "stock": 100,
+    "category": "Sports"
+  }
+]

@@ -1,0 +1,26 @@
+{
+    "1": {
+        "user_id": 1,
+        "name": "aditya",
+        "email": "aditya@user.com",
+        "password": "aditya9811"
+    },
+    "2": {
+        "user_id": 2,
+        "name": "vansh",
+        "email": "vansh@user.com",
+        "password": "vansh9811"
+    },
+    "3": {
+        "user_id": 3,
+        "name": "ravi",
+        "email": "ravi@user.com",
+        "password": "ravi9811"
+    },
+    "4": {
+        "user_id": 4,
+        "name": "karan",
+        "email": "karan@user.com",
+        "password": "karan9811"
+    }
+}
